@@ -12,4 +12,4 @@ CeraLume is a fictional skincare brand created for projects 02 and 03.
 
 ## Author
 
-**Zara Naseer** · BSCS, UIT Karachi · [GitHub](https://github.com/zarakhan3913)
+**Zara Naseer** · BSCS, UIT University Karachi · [GitHub](https://github.com/zarakhan3913)
