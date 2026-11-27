@@ -21,12 +21,16 @@ A no-code customer-support chatbot for **CeraLume**, a fictional skincare brand,
 | [evidence/before-after.pdf](evidence/before-after.pdf) | Before and after screenshots of the fixes |
 | [handover.pdf](handover.pdf) | How the bot is built and how to update it without code |
 
+
+
 ## Testing and results
 
 - Tested with **5 testers** (anonymized in the logs)
 - Testing exposed **8 problems**, mostly gaps in the knowledge base (missing usage steps, missing ingredient information) plus one guardrail issue where the bot restated a shipping policy inconsistently
 - All 8 fixes were published as version v1.01 and re-tested: **7 fully fixed, 1 partly fixed** (reply length for general questions)
 - What worked well: medical questions were always refused correctly, Roman Urdu was understood every time, and prices and the return policy were always correct
+  https://github.com/user-attachments/assets/1ea9459f-4285-4508-999f-deaf143eba0a
+
 
 ## Limitations
 
